@@ -15,4 +15,4 @@ lxml>=5.0.0
 
 #Environmnet variables
 python-dotenv>=1.0.0
-
+rich
