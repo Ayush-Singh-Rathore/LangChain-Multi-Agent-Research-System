@@ -124,23 +124,6 @@ The application displays:
 4. Critic feedback
 5. Final report
 
-## Downloading Reports
-
-Select **Download Report** to save the final output as `research_report.md`.
-
-## Contributing
-
-Contributions are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit the changes.
-4. Open a pull request.
-
-## License
-
-No license is currently specified. Add a `LICENSE` file before releasing or distributing the project publicly.
-
 ## Disclaimer
 
 AI-generated reports may contain inaccurate or outdated information. Verify important claims against reliable source material.
