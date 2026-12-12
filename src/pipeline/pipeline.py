@@ -31,8 +31,8 @@ def run_research_pipeline(topic : str) -> dict:
     reader_result = reader_agent.invoke({
         "messages": [("user",
             f"Based on the following search results about '{topic}', "
-            f"pick the relvant URLs and scrape it for deeper content.\n\n"
-            f"Search Results:\n{state['search_results'][:8000]}"
+            f"pick the most relevant URL and scrape it for deeper content.\n\n"
+            f"Search Results:\n{state['search_results'][:800]}"
         )]
     })
 
